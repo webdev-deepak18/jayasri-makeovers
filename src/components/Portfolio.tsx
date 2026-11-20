@@ -78,6 +78,11 @@ const images: PortfolioImage[] = [
   { src: "/images/portfolio/simple-14.webp", category: "simple" },
   { src: "/images/portfolio/bridal-10.webp", category: "hd-bridal" },
   { src: "/images/portfolio/simple-15.webp", category: "simple" },
+
+  // 2026-11-20 Sowmika, Hoo Mudisuva Shastra (Simple Makeover incl. hair + saree draping)
+  { src: "/images/portfolio/simple-16.webp", category: ["simple", "hairstyle"] },
+  { src: "/images/portfolio/simple-17.webp", category: "simple" },
+  { src: "/images/portfolio/hair-24.webp", category: "hairstyle" },
 ];
 
 export default function Portfolio() {
