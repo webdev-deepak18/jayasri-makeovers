@@ -30,9 +30,9 @@ export default function Navbar() {
     <>
       <nav className={`flex items-center justify-between px-6 py-4 sticky top-0 z-50 border-b border-brand-secondary/20 shadow-sm transition-colors duration-300 ${isMenuOpen ? 'bg-[#fdf8f4]' : 'bg-brand-light/95 backdrop-blur-md'}`}>
         <div className="flex items-center relative z-50">
-          <h1 className="font-playfair font-bold text-xl text-brand-primary tracking-wide">
+          <p className="font-playfair font-bold text-xl text-brand-primary tracking-wide">
             Jayasri <span className="text-brand-secondary">Makeovers</span>
-          </h1>
+          </p>
         </div>
         
         <div className="flex items-center gap-4 relative z-50">

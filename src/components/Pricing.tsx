@@ -24,6 +24,7 @@ export default function Pricing() {
             <span className="font-poppins font-bold text-brand-primary text-xl whitespace-nowrap">₹3000</span>
           </div>
           <p className="text-sm text-neutral-500 leading-relaxed">{t("pricing.simpleInclude")}</p>
+          <p className="text-xs text-brand-primary/80 font-medium mt-2">{t("pricing.simpleFor")}</p>
         </div>
 
         {/* HD Bridal */}
@@ -33,6 +34,7 @@ export default function Pricing() {
             <span className="font-poppins font-bold text-brand-primary text-xl whitespace-nowrap">₹5000</span>
           </div>
           <p className="text-sm text-neutral-500 leading-relaxed">{t("pricing.hdBridalInclude")}</p>
+          <p className="text-xs text-brand-primary/80 font-medium mt-2">{t("pricing.hdBridalFor")}</p>
         </div>
 
         {/* Engagement */}
@@ -42,6 +44,7 @@ export default function Pricing() {
             <span className="font-poppins font-bold text-brand-primary text-xl whitespace-nowrap">₹4000</span>
           </div>
           <p className="text-sm text-neutral-500 leading-relaxed">{t("pricing.engagementInclude")}</p>
+          <p className="text-xs text-brand-primary/80 font-medium mt-2">{t("pricing.engagementFor")}</p>
         </div>
 
         {/* Saree & Hair */}
@@ -51,6 +54,7 @@ export default function Pricing() {
             <span className="font-poppins font-bold text-brand-primary text-xl whitespace-nowrap">₹1000</span>
           </div>
           <p className="text-sm text-neutral-500 leading-relaxed">{t("pricing.sareeHairInclude")}</p>
+          <p className="text-xs text-brand-primary/80 font-medium mt-2">{t("pricing.sareeHairFor")}</p>
         </div>
 
       </div>

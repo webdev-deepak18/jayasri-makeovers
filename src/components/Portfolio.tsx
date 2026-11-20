@@ -210,7 +210,7 @@ export default function Portfolio() {
           >
             <Image
               src={img.src}
-              alt={`Jayasri Makeovers - Professional ${Array.isArray(img.category) ? img.category.join(", ") : img.category} makeup and hairstyling in Bangalore`}
+              alt={img.src.includes("babyshower") ? "Jayasri Makeovers - Baby shower (seemantha) makeup and saree draping in Bangalore" : `Jayasri Makeovers - Professional ${Array.isArray(img.category) ? img.category.join(", ") : img.category} makeup and hairstyling in Bangalore`}
               width={400}
               height={600}
               className="w-full h-auto object-cover transform transition-transform duration-700 group-hover:scale-105 protect-image"
