@@ -83,6 +83,15 @@ const images: PortfolioImage[] = [
   { src: "/images/portfolio/simple-16.webp", category: ["simple", "hairstyle"] },
   { src: "/images/portfolio/simple-17.webp", category: "simple" },
   { src: "/images/portfolio/hair-24.webp", category: "hairstyle" },
+
+  // 2026-12-03 two clients (Simple Makeover + saree draping + hairstyle); originals in 00-reels/00-assets/2026-12-03_*
+  { src: "/images/portfolio/simple-18.webp", category: "simple" },
+  { src: "/images/portfolio/simple-19.webp", category: "simple" },
+  { src: "/images/portfolio/hair-25.webp", category: "hairstyle" },
+  { src: "/images/portfolio/simple-20.webp", category: "simple" },
+  { src: "/images/portfolio/simple-21.webp", category: "simple" },
+  { src: "/images/portfolio/hair-26.webp", category: "hairstyle" },
+  { src: "/images/portfolio/hair-27.webp", category: "hairstyle" },
 ];
 
 export default function Portfolio() {
